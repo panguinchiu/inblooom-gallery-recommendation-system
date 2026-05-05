@@ -1,0 +1,29 @@
+{
+  "slug": "session",
+  "title": "個案",
+  "hero": {
+    "eyebrow": "Session",
+    "title": "個案服務",
+    "subtitle": ""
+  },
+  "sections": [
+    {
+      "id": "process",
+      "title": "5-step process",
+      "body": "Step 1\nStep 2\nStep 3\nStep 4\nStep 5",
+      "images": ["/atmosphere-room.svg"]
+    },
+    {
+      "id": "reassurance",
+      "title": "reassurance section",
+      "body": "Taipei\nin-person only\n4-6 hours",
+      "images": []
+    }
+  ],
+  "cta": {
+    "title": "如果你想更靠近自己",
+    "text": "可以先聯絡 Carol，確認這是否是適合你的開始。",
+    "label": "聯絡 Carol",
+    "href": "/contact"
+  }
+}

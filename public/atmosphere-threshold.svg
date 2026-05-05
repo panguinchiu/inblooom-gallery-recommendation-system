@@ -1,0 +1,15 @@
+<svg width="1400" height="1400" viewBox="0 0 1400 1400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="1400" fill="#E8E1D8"/>
+  <filter id="texture">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer>
+      <feFuncA type="table" tableValues="0 0.06"/>
+    </feComponentTransfer>
+  </filter>
+  <rect width="1400" height="1400" filter="url(#texture)" opacity="0.6"/>
+  <circle cx="682" cy="648" r="326" fill="#F5F1EA" opacity="0.34"/>
+  <circle cx="682" cy="648" r="198" fill="#F5F1EA" opacity="0.28"/>
+  <path d="M314 1084C527 930 769 920 1046 1084" stroke="#1F3F3A" stroke-width="2" opacity="0.14"/>
+  <path d="M236 332C420 432 664 448 1132 296" stroke="#CFC7BC" stroke-width="2" opacity="0.42"/>
+</svg>

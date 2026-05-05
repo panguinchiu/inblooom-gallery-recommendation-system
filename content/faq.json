@@ -1,0 +1,50 @@
+{
+  "slug": "faq",
+  "title": "FAQ",
+  "hero": {
+    "eyebrow": "FAQ",
+    "title": "常見問題",
+    "subtitle": ""
+  },
+  "sections": [
+    {
+      "id": "atmosphere",
+      "title": "FAQ atmosphere",
+      "body": "",
+      "images": ["/atmosphere-paper.svg"]
+    }
+  ],
+  "faqGroups": [
+    {
+      "category": "Process",
+      "items": [
+        {
+          "question": "QHHT 個案需要多久？",
+          "answer": "直接回答：QHHT 個案通常需要 4-6 hours。\n\n說明：Carol 的 QHHT 個案以完整的內在探索流程進行。"
+        },
+        {
+          "question": "個案在哪裡進行？",
+          "answer": "直接回答：個案在 Taipei 進行。\n\n說明：目前以台北現場個案為主。"
+        }
+      ]
+    },
+    {
+      "category": "Service",
+      "items": [
+        {
+          "question": "是否提供線上個案？",
+          "answer": "直接回答：in-person only。\n\n說明：Carol 的 QHHT 個案以現場進行為準。"
+        }
+      ]
+    },
+    {
+      "category": "Suitability",
+      "items": [
+        {
+          "question": "這適合正在尋找什麼的人？",
+          "answer": "直接回答：適合正在靠近 trust、transformation、inquiry 的人。\n\n說明：樂見｜內在探索空間不是行銷網站，而是信任、轉化與詢問的入口。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "method",
+  "title": "方法",
+  "hero": {
+    "eyebrow": "Method",
+    "title": "QHHT",
+    "subtitle": ""
+  },
+  "sections": [
+    {
+      "id": "explanation",
+      "title": "Poetic explanation",
+      "body": "QHHT\nDolores Cannon\ntraditional hypnosis",
+      "images": ["/atmosphere-room.svg"]
+    }
+  ]
+}

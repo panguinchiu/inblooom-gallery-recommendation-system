@@ -1,0 +1,29 @@
+{
+  "slug": "about",
+  "title": "關於",
+  "hero": {
+    "eyebrow": "About Carol",
+    "title": "關於 Carol",
+    "subtitle": ""
+  },
+  "sections": [
+    {
+      "id": "philosophy",
+      "title": "Philosophy text",
+      "body": "信任\n轉化\n詢問",
+      "images": ["/atmosphere-threshold.svg"]
+    },
+    {
+      "id": "background",
+      "title": "Background",
+      "body": "2016+\n1600+ sessions\nQHHT + NGH",
+      "images": []
+    },
+    {
+      "id": "style",
+      "title": "Working style",
+      "body": "從理解人開始，而不是只學技術。",
+      "images": []
+    }
+  ]
+}

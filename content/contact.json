@@ -1,0 +1,41 @@
+{
+  "slug": "contact",
+  "title": "聯絡",
+  "hero": {
+    "eyebrow": "Contact",
+    "title": "聯絡",
+    "subtitle": ""
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Contact atmosphere",
+      "body": "",
+      "images": ["/atmosphere-paper.svg"]
+    },
+    {
+      "id": "ig",
+      "title": "IG",
+      "body": "IG",
+      "images": []
+    },
+    {
+      "id": "location",
+      "title": "Location",
+      "body": "Taipei",
+      "images": []
+    },
+    {
+      "id": "expectation",
+      "title": "expectation setting",
+      "body": "soft\ninquiry-based\nno aggressive language",
+      "images": []
+    }
+  ],
+  "cta": {
+    "title": "如果你想更靠近自己",
+    "text": "如果你想開始，請先留下你的詢問。",
+    "label": "聯絡 Carol",
+    "href": "/contact"
+  }
+}

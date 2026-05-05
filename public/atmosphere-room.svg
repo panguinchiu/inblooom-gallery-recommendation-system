@@ -1,0 +1,17 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1200" fill="#F5F1EA"/>
+  <filter id="grain">
+    <feTurbulence type="fractalNoise" baseFrequency="0.62" numOctaves="4" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer>
+      <feFuncA type="table" tableValues="0 0.055"/>
+    </feComponentTransfer>
+  </filter>
+  <rect width="1600" height="1200" filter="url(#grain)"/>
+  <rect x="242" y="188" width="1116" height="746" fill="#E8E1D8" opacity="0.58"/>
+  <rect x="360" y="292" width="438" height="524" fill="#F5F1EA" opacity="0.52"/>
+  <rect x="888" y="262" width="226" height="584" fill="#CFC7BC" opacity="0.22"/>
+  <path d="M245 934H1356" stroke="#1F3F3A" stroke-opacity="0.16" stroke-width="2"/>
+  <path d="M360 292L242 188" stroke="#1F3F3A" stroke-opacity="0.1"/>
+  <path d="M1114 846L1358 934" stroke="#1F3F3A" stroke-opacity="0.1"/>
+</svg>

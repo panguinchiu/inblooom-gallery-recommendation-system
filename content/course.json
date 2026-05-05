@@ -1,0 +1,65 @@
+{
+  "slug": "course",
+  "title": "課程",
+  "hero": {
+    "eyebrow": "Course",
+    "title": "如果你想學催眠，這會是一個開始",
+    "subtitle": "從理解人開始，而不是只學技術"
+  },
+  "sections": [
+    {
+      "id": "state",
+      "title": "State narrative",
+      "body": "不是 learning，\n而是 entering state。",
+      "images": ["/atmosphere-threshold.svg"]
+    },
+    {
+      "id": "essence",
+      "title": "Course essence",
+      "body": "從理解人開始，而不是只學技術",
+      "images": []
+    },
+    {
+      "id": "content",
+      "title": "Course content",
+      "body": "催眠\n理解人\n狀態",
+      "images": []
+    },
+    {
+      "id": "practice",
+      "title": "Practice structure",
+      "body": "practice structure",
+      "images": []
+    },
+    {
+      "id": "format",
+      "title": "Format",
+      "body": "Taipei in-person",
+      "images": []
+    },
+    {
+      "id": "for",
+      "title": "Who it's for",
+      "body": "如果你想學催眠，這會是一個開始",
+      "images": []
+    },
+    {
+      "id": "next",
+      "title": "Next step",
+      "body": "advanced",
+      "images": []
+    },
+    {
+      "id": "timeline",
+      "title": "Timeline",
+      "body": "winter",
+      "images": []
+    }
+  ],
+  "cta": {
+    "title": "如果你想更靠近自己",
+    "text": "課程只以聯絡開始。\n沒有價格，沒有排程表，沒有急迫推銷。",
+    "label": "聯絡 Carol",
+    "href": "/contact"
+  }
+}

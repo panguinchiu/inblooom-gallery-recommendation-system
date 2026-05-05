@@ -1,0 +1,53 @@
+{
+  "slug": "home",
+  "title": "首頁",
+  "hero": {
+    "eyebrow": "LE JIAN｜Inner Work",
+    "title": "樂見｜內在探索空間\nLE JIAN｜Inner Work",
+    "subtitle": "這不是一個行銷網站。\n這是一個信任、轉化與詢問的入口。"
+  },
+  "sections": [
+    {
+      "id": "resonance",
+      "title": "問題的共振",
+      "body": "trust + transformation + inquiry-based experience",
+      "images": ["/atmosphere-paper.svg"]
+    },
+    {
+      "id": "qhht",
+      "title": "What is QHHT",
+      "body": "QHHT 是樂見｜內在探索空間中的一種內在探索方法。",
+      "images": ["/atmosphere-room.svg"]
+    },
+    {
+      "id": "about",
+      "title": "關於 Carol",
+      "body": "Carol\nQHHT\nTaipei",
+      "images": []
+    },
+    {
+      "id": "session",
+      "title": "個案服務入口",
+      "body": "4-6 hours\nTaipei\nin-person only",
+      "images": []
+    },
+    {
+      "id": "course",
+      "title": "課程入口",
+      "body": "如果你想學催眠，這會是一個開始\n從理解人開始，而不是只學技術",
+      "images": []
+    },
+    {
+      "id": "faq",
+      "title": "FAQ preview",
+      "body": "Process\nService\nSuitability",
+      "images": []
+    }
+  ],
+  "cta": {
+    "title": "如果你想更靠近自己",
+    "text": "如果你想開始，請先從一個溫和的詢問開始。",
+    "label": "聯絡 Carol",
+    "href": "/contact"
+  }
+}

@@ -1,0 +1,15 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1100" fill="#EFE9DF"/>
+  <filter id="noise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer>
+      <feFuncA type="table" tableValues="0 0.075"/>
+    </feComponentTransfer>
+  </filter>
+  <rect width="1600" height="1100" filter="url(#noise)" opacity="0.55"/>
+  <path d="M146 791C350 654 612 652 819 742C1044 840 1249 845 1469 688" stroke="#CFC7BC" stroke-width="2" opacity="0.34"/>
+  <path d="M212 260C486 351 676 282 913 226C1118 178 1296 191 1451 268" stroke="#1F3F3A" stroke-width="1" opacity="0.12"/>
+  <rect x="214" y="154" width="702" height="764" fill="#F5F1EA" opacity="0.38"/>
+  <rect x="974" y="98" width="238" height="904" fill="#E8E1D8" opacity="0.44"/>
+</svg>
